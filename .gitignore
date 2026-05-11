@@ -1,0 +1,15 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+data/*.sqlite3
+data/processed_text/*
+data/summaries/*
+data/raw_pdfs/*
+!data/processed_text/.gitkeep
+!data/summaries/.gitkeep
+!data/raw_pdfs/.gitkeep
